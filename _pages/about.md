@@ -130,7 +130,7 @@ redirect_from:
 
     <h2>📣 分享快乐</h2>
     <ul>
-      <li>🎮 在《原神》中达成<strong>满命哥伦比娅</strong>——继芙宁娜之后我的第二个满命角色。</li>
+      <li>🎮 在《原神》中达成<strong>芙宁娜满命与哥伦比娅满命</strong>。</li>
       <li>🎮 在《王者荣耀》S43 赛季达到巅峰赛 2000 分与传奇王者段位。</li>
       <li>🎉 论文 <em>DPEPO</em> 被 <strong>ACL 2026</strong> 录用！</li>
       <li>🏆 在 Multimodal DeepResearch 榜单（BrowseComp-VL, MM-BrowseComp, LiveVQA, MMSearch, Human's Last Exam）取得 SOTA 表现。</li>
@@ -160,7 +160,7 @@ redirect_from:
 
     <h2>📣 Share Happiness With You</h2>
     <ul>
-      <li>🎮 Achieved C6 Columbia in Genshin Impact — My second C6 character after Furina.</li>
+      <li>🎮 Achieved C6 Furina and C6 Columbia in Genshin Impact.</li>
       <li>🎮 Reached peak 2000 points and Legendary King tier in Honor of Kings S43.</li>
       <li>🎉 Our paper <em>DPEPO</em> was accepted to <strong>ACL 2026</strong>!</li>
       <li>🏆 Achieved SOTA performance across Multimodal DeepResearch benchmarks (BrowseComp-VL, MM-BrowseComp, LiveVQA, MMSearch, and Human's Last Exam).</li>
