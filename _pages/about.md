@@ -13,10 +13,13 @@ During my undergraduate studies, I participated in research on embodied intellig
 
 ## 📣 Share Happiness With You
 
-- **[2026.02]** 🎮 Achieved C6 Columbia in Genshin Impact — My second C6 character after Furina.
-- **[2026.05]** 🎮 Reached peak 2000 points and Legendary King tier in Honor of Kings S43.
-- **[2026.03]** 🎉 Our paper *DPEPO* was accepted to **ACL 2026**!
-- **[2026.01]** 🏆 Achieved Rank 1 on the BFCL benchmark among 7B-scale models.
+- 🎮 Achieved C6 Columbia in Genshin Impact — My second C6 character after Furina.
+- 🎮 Reached peak 2000 points and Legendary King tier in Honor of Kings S43.
+- 🎉 Our paper *DPEPO* was accepted to **ACL 2026**!
+- 🏆 Achieved SOTA performance across Multimodal DeepResearch benchmarks (BrowseComp-VL, MM-BrowseComp, LiveVQA, MMSearch, and Human's Last Exam).
+- 🏆 Achieved 1st place in average score across GUI Grounding benchmarks (ScreenSpot-Pro, ScreenSpot-V2, and MMBench-GUI).
+- 🏆 Outperformed existing fine-grained RL methods on Embodied Simulated benchmarks (ALFWorld and ScienceWorld).
+- 🏆 Achieved Rank 1 among 7B-scale models on BFCL, and surpassed all open-source and proprietary models on Extended BFCL.
 
 ## 🧑🏻‍💻 Internship Experiences
 
