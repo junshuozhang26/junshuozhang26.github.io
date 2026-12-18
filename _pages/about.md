@@ -129,14 +129,21 @@ redirect_from:
     <p>研究方向：<strong>Large Language Models</strong>，<strong>Reinforcement Learning</strong>，<strong>Agentic Search</strong></p>
 
     <h2>📣 分享快乐</h2>
+    <h3>Leaderboard</h3>
     <ul>
-      <li>🎮 在《原神》中达成<strong>芙宁娜满命与哥伦比娅满命</strong>。</li>
-      <li>🎮 在《王者荣耀》S43 赛季达到巅峰赛 2000 分与传奇王者段位。</li>
-      <li>🎉 论文 <em>DPEPO</em> 被 <strong>ACL 2026</strong> 录用！</li>
-      <li>🏆 在 Multimodal DeepResearch 榜单（BrowseComp-VL, MM-BrowseComp, LiveVQA, MMSearch, Human's Last Exam）取得 SOTA 表现。</li>
-      <li>🏆 在 GUI Grounding 榜单（ScreenSpot-Pro, ScreenSpot-V2, MMBench-GUI）取得均分第一。</li>
-      <li>🏆 在 Embodied Simulated 榜单（ALFWorld, ScienceWorld）超越现有细粒度强化学习方法。</li>
-      <li>🏆 取得 BFCL 榜单 7B 量级第一，并在 Extended BFCL 上超越所有开源与闭源模型。</li>
+      <li><strong>[2026.05–2026.12]</strong> 🏆 在 Multimodal DeepResearch 榜单（BrowseComp-VL, MM-BrowseComp, LiveVQA, MMSearch, Human's Last Exam）取得 SOTA 表现。</li>
+      <li><strong>[2026.03–2026.07]</strong> 🏆 在 GUI Grounding 榜单（ScreenSpot-Pro, ScreenSpot-V2, MMBench-GUI）取得均分第一。</li>
+      <li><strong>[2026.03]</strong> 🎉 论文 <em>DPEPO</em> 被 <strong>ACL 2026</strong> 录用！</li>
+      <li><strong>[2025.11–2026.03]</strong> 🏆 在 Embodied Simulated 榜单（ALFWorld, ScienceWorld）超越现有细粒度强化学习方法。</li>
+      <li><strong>[2025.07–2026.03]</strong> 🏆 取得 BFCL 榜单 7B 量级第一，并在 Extended BFCL 上超越所有开源与闭源模型。</li>
+    </ul>
+    <h3>Game</h3>
+    <ul>
+      <li><strong>[2026.05]</strong> 🎮 在《王者荣耀》S43 赛季达到巅峰赛 2000 分与传奇王者段位。</li>
+      <li><strong>[2026.01]</strong> 🎮 在《原神》中达成<strong>哥伦比娅满命</strong>。</li>
+      <li><strong>[2023.11]</strong> 🎮 在《原神》中达成<strong>芙宁娜满命</strong>。</li>
+      <li>🎮 在《原神》中达成<strong>芙宁娜、哥伦比娅、桑多涅 95 级</strong>。</li>
+      <li>🎮 在《原神》中达成<strong>刻晴、迪卢克、莫娜满命</strong>。</li>
     </ul>
 
     <h2>🧑🏻‍💻 实习经历</h2>
@@ -159,14 +166,21 @@ redirect_from:
     <p>Research Interests: <strong>Large Language Models</strong>, <strong>Reinforcement Learning</strong>, <strong>Agentic Search</strong></p>
 
     <h2>📣 Share Happiness With You</h2>
+    <h3>Leaderboard</h3>
     <ul>
-      <li>🎮 Achieved C6 Furina and C6 Columbia in Genshin Impact.</li>
-      <li>🎮 Reached peak 2000 points and Legendary King tier in Honor of Kings S43.</li>
-      <li>🎉 Our paper <em>DPEPO</em> was accepted to <strong>ACL 2026</strong>!</li>
-      <li>🏆 Achieved SOTA performance across Multimodal DeepResearch benchmarks (BrowseComp-VL, MM-BrowseComp, LiveVQA, MMSearch, and Human's Last Exam).</li>
-      <li>🏆 Achieved 1st place in average score across GUI Grounding benchmarks (ScreenSpot-Pro, ScreenSpot-V2, and MMBench-GUI).</li>
-      <li>🏆 Outperformed existing fine-grained RL methods on Embodied Simulated benchmarks (ALFWorld and ScienceWorld).</li>
-      <li>🏆 Achieved Rank 1 among 7B-scale models on BFCL, and surpassed all open-source and proprietary models on Extended BFCL.</li>
+      <li><strong>[2026.05–2026.12]</strong> 🏆 Achieved SOTA performance across Multimodal DeepResearch benchmarks (BrowseComp-VL, MM-BrowseComp, LiveVQA, MMSearch, and Human's Last Exam).</li>
+      <li><strong>[2026.03–2026.07]</strong> 🏆 Achieved 1st place in average score across GUI Grounding benchmarks (ScreenSpot-Pro, ScreenSpot-V2, and MMBench-GUI).</li>
+      <li><strong>[2026.03]</strong> 🎉 Our paper <em>DPEPO</em> was accepted to <strong>ACL 2026</strong>!</li>
+      <li><strong>[2025.11–2026.03]</strong> 🏆 Outperformed existing fine-grained RL methods on Embodied Simulated benchmarks (ALFWorld and ScienceWorld).</li>
+      <li><strong>[2025.07–2026.03]</strong> 🏆 Achieved Rank 1 among 7B-scale models on BFCL, and surpassed all open-source and proprietary models on Extended BFCL.</li>
+    </ul>
+    <h3>Game</h3>
+    <ul>
+      <li><strong>[2026.05]</strong> 🎮 Reached peak 2000 points and Legendary King tier in Honor of Kings S43.</li>
+      <li><strong>[2026.01]</strong> 🎮 Achieved C6 Columbina in Genshin Impact.</li>
+      <li><strong>[2023.11]</strong> 🎮 Achieved C6 Furina in Genshin Impact.</li>
+      <li>🎮 Reached Lv. 95 with Furina, Columbina, and Sandrone in Genshin Impact.</li>
+      <li>🎮 Achieved C6 Keqing, C6 Diluc, and C6 Mona in Genshin Impact.</li>
     </ul>
 
     <h2>🧑🏻‍💻 Internship Experiences</h2>
