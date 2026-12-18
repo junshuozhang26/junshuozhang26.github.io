@@ -40,111 +40,176 @@ During my undergraduate studies, I participated in research on embodied intellig
     float: right !important;
   }
 }
-.paper-box {
-  display: flex;
-  justify-content: flex-start;
-  align-items: flex-start;
-  margin: 1.5em 0;
-  padding: 1em;
-  border: 1px solid #e0e0e0;
-  border-radius: 8px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-  transition: box-shadow 0.3s ease;
+.pub-category {
+  margin-top: 1.4em;
+  margin-bottom: 0.6em;
+  font-size: 1.1em;
+  font-weight: 700;
+  border-bottom: 1px solid #eaeaea;
+  padding-bottom: 0.3em;
 }
-.paper-box:hover {
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+.pub-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0 0 1.2em 0;
 }
-.paper-box-image {
-  flex: 0 0 25%;
-  max-width: 200px;
-  padding-right: 20px;
+.pub-item {
+  position: relative;
+  padding-left: 2.2em;
+  margin-bottom: 0.9em;
+  line-height: 1.55;
+  font-size: 0.95em;
 }
-.paper-box-image .badge {
-  background-color: #4a90d9;
-  color: white;
-  padding: 3px 8px;
-  border-radius: 4px;
-  font-size: 0.75rem;
+.pub-index {
+  position: absolute;
+  left: 0;
   font-weight: 600;
+  color: #555;
+}
+.pub-title {
+  font-weight: 600;
+  color: #222;
+}
+.pub-meta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-left: 4px;
+  vertical-align: middle;
+}
+.pub-badge {
   display: inline-block;
-  margin-bottom: 6px;
+  padding: 1px 7px;
+  border-radius: 4px;
+  font-size: 0.78em;
+  font-weight: 600;
+  line-height: 1.4;
 }
-.paper-box-text {
-  flex: 1;
+.pub-badge-venue {
+  background-color: #e8f1fb;
+  color: #1f5fa8;
 }
-@media (max-width: 768px) {
-  .paper-box {
-    flex-direction: column;
-  }
-  .paper-box-image {
-    max-width: 100%;
-    padding-right: 0;
-    padding-bottom: 10px;
-  }
+.pub-badge-ccf {
+  background-color: #f3ecff;
+  color: #6b3fa0;
+}
+.pub-badge-role {
+  background-color: #e9f7ef;
+  color: #1e7e48;
+}
+.pub-badge-status {
+  background-color: #fff4e5;
+  color: #a65c00;
 }
 </style>
 
-<div class="paper-box">
-  <div class="paper-box-image">
-    <div>
-      <div class="badge">In Progress</div>
-      <img src="/images/HTTA.png" alt="HTAA" width="100%">
-    </div>
-  </div>
-  <div class="paper-box-text">
-    <p><strong>HTAA: Enhancing LLM Planning via Hybrid Toolset Agentization & Adaptation</strong></p>
-    <p>A hierarchical framework that encapsulates co-used tools into specialized agent tools with Asymmetric Planner Adaptation, achieving SOTA on real-world POI tasks while reducing trajectory length and context overhead.</p>
-  </div>
-</div>
+<div class="pub-category">Agentic Post-Training, Reinforcement Learning</div>
+<ul class="pub-list">
+  <li class="pub-item">
+    <span class="pub-index">[1]</span>
+    <strong>Junshuo Zhang</strong>, Chengrui Huang, Feng Guo, Zihan Li, Ke Shi, Menghua Jiang, Jiguo Yu, Shuo Shang, Shen Gao.
+    <span class="pub-title">“Diverse Parallel Exploration Policy Optimization for LLM-based Agents.”</span>
+    <span class="pub-meta">
+      <span class="pub-badge pub-badge-ccf">CCF-A</span>
+      <span class="pub-badge pub-badge-venue">ACL 2026</span>
+      <span class="pub-badge pub-badge-role">First Author</span>
+    </span>
+  </li>
+  <li class="pub-item">
+    <span class="pub-index">[2]</span>
+    <strong>Junshuo Zhang</strong>, Ming Gao, Yao Zhang, Chengrui Huang, Ke Shi, Feng Guo, Shuo Shang, Shen Gao.
+    <span class="pub-title">“Relative Progress Estimation Policy Optimization under the Search with Evolving Facts Paradigm.”</span>
+    <span class="pub-meta">
+      <span class="pub-badge pub-badge-ccf">CCF-A</span>
+      <span class="pub-badge pub-badge-venue">SIGIR 2027</span>
+      <span class="pub-badge pub-badge-role">First Author</span>
+      <span class="pub-badge pub-badge-status">Under Review</span>
+    </span>
+  </li>
+  <li class="pub-item">
+    <span class="pub-index">[3]</span>
+    Chengrui Huang, <strong>Junshuo Zhang</strong>, Zhiyuan Ma, Xikun Wang, Ximeng Wang, Menghua Jiang, Gang Zeng, Zhaobing Han, Shen Gao, Shuo Shang.
+    <span class="pub-title">“HTAA: Enhancing LLM Planning via Hybrid Toolset Agentization and Adaptation.”</span>
+    <span class="pub-meta">
+      <span class="pub-badge pub-badge-ccf">CCF-A</span>
+      <span class="pub-badge pub-badge-venue">KDD 2026</span>
+      <span class="pub-badge pub-badge-role">Co-first Author</span>
+      <span class="pub-badge pub-badge-status">Under Review</span>
+    </span>
+  </li>
+  <li class="pub-item">
+    <span class="pub-index">[4]</span>
+    <strong>Junshuo Zhang</strong>, Ke Shi, Jinyuan Zhang, Chengrui Huang, Zhaobing Han, Gang Zeng, Menghua Jiang, Ximeng Wang, Meng Wang, Shuo Shang, Shen Gao.
+    <span class="pub-title">“Hierarchical Tree-Guided Grounding for GUI Localization via Ancestor-Descendant Traversal.”</span>
+    <span class="pub-meta">
+      <span class="pub-badge pub-badge-ccf">CCF-B</span>
+      <span class="pub-badge pub-badge-venue">GeoInformatica</span>
+      <span class="pub-badge pub-badge-role">First Author</span>
+      <span class="pub-badge pub-badge-status">Under Review</span>
+    </span>
+  </li>
+  <li class="pub-item">
+    <span class="pub-index">[5]</span>
+    Qinglin Yang, <strong>Junshuo Zhang</strong>, Xincheng Wang, Shen Gao, Shuo Shang.
+    <span class="pub-title">“PageGUI: Knowing Where to Act with Page-Grounded Skills for Mobile GUI Agents.”</span>
+    <span class="pub-meta">
+      <span class="pub-badge pub-badge-ccf">CCF-A</span>
+      <span class="pub-badge pub-badge-venue">WWW 2027</span>
+      <span class="pub-badge pub-badge-role">Co-first Author</span>
+      <span class="pub-badge pub-badge-status">Under Review</span>
+    </span>
+  </li>
+  <li class="pub-item">
+    <span class="pub-index">[6]</span>
+    Feng Guo, Jinpeng Li, Yao Zhang, Jiawen Lan, Ruixiang Feng, Yuntao Wen, <strong>Junshuo Zhang</strong>, Xiyuan Zhang, Rui Zhang, Fei Mi, Shen Gao, Caiyan Qin, Shuo Shang.
+    <span class="pub-title">“Mem-Sonar: Self-Organizing and Self-Navigating Memory via Alternating Reinforcement Learning.”</span>
+    <span class="pub-meta">
+      <span class="pub-badge pub-badge-ccf">CCF-A</span>
+      <span class="pub-badge pub-badge-venue">ICLR 2027</span>
+    </span>
+  </li>
+  <li class="pub-item">
+    <span class="pub-index">[7]</span>
+    Ke Shi, Yuntao Wen, Xiyuan Zhang, Jinyuan Zhang, <strong>Junshuo Zhang</strong>, Feng Guo, Yushu Nie, Shen Gao, Shuo Shang.
+    <span class="pub-title">“GATE: Granularity-Adaptive Memory Tiering for Evidence-Aware Agentic Recommendation.”</span>
+    <span class="pub-meta">
+      <span class="pub-badge pub-badge-ccf">CCF-A</span>
+      <span class="pub-badge pub-badge-venue">WWW 2027</span>
+    </span>
+  </li>
+</ul>
 
-<div class="paper-box">
-  <div class="paper-box-image">
-    <div>
-      <div class="badge">In Progress</div>
-      <img src="/images/HTTA.png" alt="LADT" width="100%">
-    </div>
-  </div>
-  <div class="paper-box-text">
-    <p><strong>LADT: Hierarchical Tree-Guided Grounding for GUI Localization via Ancestor-Descendant Traversal</strong></p>
-    <p>A novel paradigm for GUI element localization via iterative DOM tree traversal with a Subsumption-Aware Hierarchical Reward, achieving SOTA on three Web/GUI benchmarks with strong cross-platform generalization.</p>
-  </div>
-</div>
+<div class="pub-category">Information Retrieval and Recommendation</div>
+<ul class="pub-list">
+  <li class="pub-item">
+    <span class="pub-index">[1]</span>
+    Chongyang Tao, Tao Shen, Shen Gao, <strong>Junshuo Zhang</strong>, Zhen Li, Kai Hua, Wenpeng Hu, Zhengwei Tao, Shuai Ma.
+    <span class="pub-title">“LLMs are Also Effective Embedding Models: An In-depth Overview.”</span>
+    <span class="pub-meta">
+      <span class="pub-badge pub-badge-ccf">CCF-A</span>
+      <span class="pub-badge pub-badge-venue">TOIS</span>
+    </span>
+  </li>
+  <li class="pub-item">
+    <span class="pub-index">[2]</span>
+    Ke Shi, Yao Zhang, Feng Guo, Jinyuan Zhang, <strong>Junshuo Zhang</strong>, Shen Gao, Shuo Shang.
+    <span class="pub-title">“FAVE: Flow-based Average Velocity Establishment for Sequential Recommendation.”</span>
+    <span class="pub-meta">
+      <span class="pub-badge pub-badge-ccf">CCF-A</span>
+      <span class="pub-badge pub-badge-venue">SIGIR 2026</span>
+    </span>
+  </li>
+</ul>
 
-<div class="paper-box">
-  <div class="paper-box-image">
-    <div>
-      <div class="badge">AAAI 2026</div>
-      <img src="/images/Unlearn.png" alt="Beyond Superficial Forgetting" width="100%">
-    </div>
-  </div>
-  <div class="paper-box-text">
-    <p><strong>Beyond Superficial Forgetting: Thorough Unlearning Through Knowledge Density Estimation and Block Re-Insertion</strong></p>
-    <p>Proposes KUnBR, a machine unlearning framework using Knowledge Density Estimation and Block Re-insertion to thoroughly remove harmful knowledge from LLMs, achieving SOTA on unlearning benchmarks.</p>
-  </div>
-</div>
-
-<div class="paper-box">
-  <div class="paper-box-image">
-    <div>
-      <div class="badge">SIGIR 2026</div>
-      <img src="/images/FAVE.png" alt="FAVE" width="100%">
-    </div>
-  </div>
-  <div class="paper-box-text">
-    <p><strong>FAVE: Flow-based Average Velocity Establishment for Sequential Recommendation</strong></p>
-    <p>A flow-based average velocity establishment approach for improving sequential recommendation systems.</p>
-  </div>
-</div>
-
-<div class="paper-box">
-  <div class="paper-box-image">
-    <div>
-      <div class="badge">arXiv 2024</div>
-      <img src="/images/LLM_Embed.png" alt="LLMs are also effective embedding models" width="100%">
-    </div>
-  </div>
-  <div class="paper-box-text">
-    <p><strong>LLMs are also effective embedding models: An in-depth overview</strong></p>
-    <p>A comprehensive survey on LLM-based embedding methods, systematizing the paradigm shift from specialized encoders to general-purpose LLMs across multilingual, long-context, and cross-modal domains.</p>
-  </div>
-</div>
+<div class="pub-category">Unlearning</div>
+<ul class="pub-list">
+  <li class="pub-item">
+    <span class="pub-index">[1]</span>
+    Feng Guo, Yuntao Wen, Shen Gao, <strong>Junshuo Zhang</strong>, Shuo Shang.
+    <span class="pub-title">“Beyond Superficial Forgetting: Thorough Unlearning Through Knowledge Density Estimation and Block Re-Insertion.”</span>
+    <span class="pub-meta">
+      <span class="pub-badge pub-badge-ccf">CCF-A</span>
+      <span class="pub-badge pub-badge-venue">AAAI 2026</span>
+    </span>
+  </li>
+</ul>
