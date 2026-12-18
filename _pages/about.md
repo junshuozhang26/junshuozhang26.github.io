@@ -31,20 +31,28 @@ redirect_from:
 .lang-toggle-btn {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 5px 14px;
+  gap: 4px;
+  padding: 4px 12px;
   font-size: 0.85em;
-  font-weight: 600;
-  color: #1f5fa8;
-  background-color: #f0f6fc;
-  border: 1px solid #c8ddf5;
-  border-radius: 20px;
+  font-weight: 400;
+  color: #888;
+  background-color: #f6f8fa;
+  border: 1px solid #d8dee4;
+  border-radius: 16px;
   cursor: pointer;
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 .lang-toggle-btn:hover {
-  background-color: #e1eefb;
-  border-color: #9ec5f0;
+  background-color: #eef2f6;
+  border-color: #b6c2cf;
+}
+#lang-root.lang-zh .lang-opt-zh,
+#lang-root.lang-en .lang-opt-en {
+  font-weight: 700;
+  color: #1f5fa8;
+}
+.lang-sep {
+  color: #bbb;
 }
 .pub-category {
   margin-top: 1.4em;
@@ -112,14 +120,13 @@ redirect_from:
 <div id="lang-root" class="lang-zh">
   <div class="lang-toggle-bar">
     <button type="button" id="lang-toggle-btn" class="lang-toggle-btn" onclick="toggleLanguage()">
-      <span data-lang="zh">🌐 Switch to English</span>
-      <span data-lang="en">🌐 切换至中文</span>
+      <span class="lang-opt-zh">CN</span><span class="lang-sep">/</span><span class="lang-opt-en">EN</span>
     </button>
   </div>
 
   <div data-lang="zh">
-    <p>你好！我是<strong>电子科技大学（UESTC）</strong>计算机科学与技术专业硕士研究生，隶属于<strong>时空大数据与智能团队</strong>，导师为 <strong>Shen Gao 教授</strong>。我的研究方向包括 <strong>Search Agents</strong>、<strong>Post-training</strong> 以及<strong>多模态大语言模型（MLLMs）</strong>。</p>
-    <p>本科阶段，我曾参与人形机器人具身智能技术相关研究，由长江学者<strong>唐家福教授</strong>领衔，<strong>Ming Gao 教授</strong>指导。</p>
+    <p>你好！我是<strong>电子科技大学（UESTC）</strong>计算机科学与技术专业硕士研究生，是<strong>时空大数据与智能团队</strong>的成员，导师为 <a href="https://shengaopku.github.io/" target="_blank"><strong>高莘教授</strong></a>。我的研究方向包括 <strong>Search Agents</strong>、<strong>Post-training</strong> 以及<strong>多模态大语言模型（MLLMs）</strong>。</p>
+    <p>本科阶段，我曾参与人形机器人具身智能技术相关研究，由长江学者<strong>唐家福教授</strong>领衔，<strong>高明教授</strong>指导。</p>
 
     <h2>📣 分享快乐</h2>
     <ul>
@@ -148,7 +155,7 @@ redirect_from:
   </div>
 
   <div data-lang="en">
-    <p>Hi! I am a Master's student in Computer Science at the University of Electronic Science and Technology of China (UESTC), where I am a member of the Spatiotemporal Big Data and Intelligence Team, supervised by Prof. Shen Gao. My research interests include <strong>Search Agents</strong>, <strong>Post-training</strong>, and <strong>Multimodal Large Language Models (MLLMs)</strong>.</p>
+    <p>Hi! I am a Master's student in Computer Science at the University of Electronic Science and Technology of China (UESTC), where I am a member of the Spatiotemporal Big Data and Intelligence Team, supervised by <a href="https://shengaopku.github.io/" target="_blank">Prof. Shen Gao</a>. My research interests include <strong>Search Agents</strong>, <strong>Post-training</strong>, and <strong>Multimodal Large Language Models (MLLMs)</strong>.</p>
     <p>During my undergraduate studies, I participated in research on embodied intelligence technology for humanoid robots, led by Changjiang Scholar Prof. Jiafu Tang, supervised by Prof. Ming Gao.</p>
 
     <h2>📣 Share Happiness With You</h2>
