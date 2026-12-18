@@ -125,7 +125,7 @@ redirect_from:
   </div>
 
   <div data-lang="zh">
-    <p>你好！我是<strong>电子科技大学（UESTC）</strong>计算机科学与技术专业硕士研究生，是<strong>时空大数据与智能团队</strong>的成员，导师为 <a href="https://shengaopku.github.io/" target="_blank"><strong>高莘教授</strong></a>。我的研究方向包括 <strong>Search Agents</strong>、<strong>Post-training</strong> 以及<strong>多模态大语言模型（MLLMs）</strong>。</p>
+    <p>你好！我是<strong>电子科技大学（UESTC）</strong>计算机科学与技术专业硕士研究生，是<strong>时空大数据与智能团队</strong>的成员，导师为 <a href="https://shengaopku.github.io/" target="_blank"><strong>高莘教授</strong></a>。我的研究方向包括 <strong>Search Agents</strong>、<strong>Post-training</strong> 以及 <strong>Multimodal Large Language Models</strong>。</p>
     <p>本科阶段，我曾参与人形机器人具身智能技术相关研究，由长江学者<strong>唐家福教授</strong>领衔，<strong>高明教授</strong>指导。</p>
 
     <h2>📣 分享快乐</h2>
