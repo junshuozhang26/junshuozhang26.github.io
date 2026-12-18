@@ -7,32 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I am a Master's student in Computer Science at the University of Electronic Science and Technology of China (UESTC), where I am a member of the Spatiotemporal Big Data and Intelligence Team, supervised by Prof. Shen Gao. My research interests include **Search Agents**, **Post-training**, and **Multimodal Large Language Models (MLLMs)**.
-
-During my undergraduate studies, I participated in research on embodied intelligence technology for humanoid robots, led by Changjiang Scholar Prof. Jiafu Tang, supervised by Prof. Ming Gao.
-
-## 📣 Share Happiness With You
-
-- 🎮 Achieved C6 Columbia in Genshin Impact — My second C6 character after Furina.
-- 🎮 Reached peak 2000 points and Legendary King tier in Honor of Kings S43.
-- 🎉 Our paper *DPEPO* was accepted to **ACL 2026**!
-- 🏆 Achieved SOTA performance across Multimodal DeepResearch benchmarks (BrowseComp-VL, MM-BrowseComp, LiveVQA, MMSearch, and Human's Last Exam).
-- 🏆 Achieved 1st place in average score across GUI Grounding benchmarks (ScreenSpot-Pro, ScreenSpot-V2, and MMBench-GUI).
-- 🏆 Outperformed existing fine-grained RL methods on Embodied Simulated benchmarks (ALFWorld and ScienceWorld).
-- 🏆 Achieved Rank 1 among 7B-scale models on BFCL, and surpassed all open-source and proprietary models on Extended BFCL.
-
-## 🧑🏻‍💻 Internship Experiences
-
-- **Algorithm Intern**, DiDi Map Research (Beijing), 2025.11 – 2026.10
-
-## 🏆 Honors & Awards
-
-- **Academic Scholarship**, 2025
-- **Model Student Scholarship**, 2024
-- **The First Prize Scholarship**, 2023
-
-## 📝 Publications
-
 <style>
 /* Force correct layout to override cached CSS */
 @media (min-width: 57.8125em) {
@@ -42,6 +16,35 @@ During my undergraduate studies, I participated in research on embodied intellig
     padding-right: 16.66667% !important;
     float: right !important;
   }
+}
+#lang-root.lang-zh [data-lang="en"] {
+  display: none !important;
+}
+#lang-root.lang-en [data-lang="zh"] {
+  display: none !important;
+}
+.lang-toggle-bar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.8em;
+}
+.lang-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px;
+  font-size: 0.85em;
+  font-weight: 600;
+  color: #1f5fa8;
+  background-color: #f0f6fc;
+  border: 1px solid #c8ddf5;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+.lang-toggle-btn:hover {
+  background-color: #e1eefb;
+  border-color: #9ec5f0;
 }
 .pub-category {
   margin-top: 1.4em;
@@ -106,6 +109,74 @@ During my undergraduate studies, I participated in research on embodied intellig
 }
 </style>
 
+<div id="lang-root" class="lang-zh">
+  <div class="lang-toggle-bar">
+    <button type="button" id="lang-toggle-btn" class="lang-toggle-btn" onclick="toggleLanguage()">
+      <span data-lang="zh">🌐 Switch to English</span>
+      <span data-lang="en">🌐 切换至中文</span>
+    </button>
+  </div>
+
+  <div data-lang="zh">
+    <p>你好！我是<strong>电子科技大学（UESTC）</strong>计算机科学与技术专业硕士研究生，隶属于<strong>时空大数据与智能团队</strong>，导师为 <strong>Shen Gao 教授</strong>。我的研究方向包括 <strong>Search Agents</strong>、<strong>Post-training</strong> 以及<strong>多模态大语言模型（MLLMs）</strong>。</p>
+    <p>本科阶段，我曾参与人形机器人具身智能技术相关研究，由长江学者<strong>唐家福教授</strong>领衔，<strong>Ming Gao 教授</strong>指导。</p>
+
+    <h2>📣 分享快乐</h2>
+    <ul>
+      <li>🎮 在《原神》中达成<strong>满命哥伦比娅</strong>——继芙宁娜之后我的第二个满命角色。</li>
+      <li>🎮 在《王者荣耀》S43 赛季达到巅峰赛 2000 分与传奇王者段位。</li>
+      <li>🎉 论文 <em>DPEPO</em> 被 <strong>ACL 2026</strong> 录用！</li>
+      <li>🏆 在 Multimodal DeepResearch 榜单（BrowseComp-VL, MM-BrowseComp, LiveVQA, MMSearch, Human's Last Exam）取得 SOTA 表现。</li>
+      <li>🏆 在 GUI Grounding 榜单（ScreenSpot-Pro, ScreenSpot-V2, MMBench-GUI）取得均分第一。</li>
+      <li>🏆 在 Embodied Simulated 榜单（ALFWorld, ScienceWorld）超越现有细粒度强化学习方法。</li>
+      <li>🏆 取得 BFCL 榜单 7B 量级第一，并在 Extended BFCL 上超越所有开源与闭源模型。</li>
+    </ul>
+
+    <h2>🧑🏻‍💻 实习经历</h2>
+    <ul>
+      <li><strong>算法实习生</strong>，滴滴 Map Research（北京），2025.11 – 2026.10</li>
+    </ul>
+
+    <h2>🏆 荣誉与奖项</h2>
+    <ul>
+      <li><strong>学业奖学金</strong>，2025</li>
+      <li><strong>三好学生奖学金</strong>，2024</li>
+      <li><strong>一等奖学金</strong>，2023</li>
+    </ul>
+
+    <h2>📝 发表论文</h2>
+  </div>
+
+  <div data-lang="en">
+    <p>Hi! I am a Master's student in Computer Science at the University of Electronic Science and Technology of China (UESTC), where I am a member of the Spatiotemporal Big Data and Intelligence Team, supervised by Prof. Shen Gao. My research interests include <strong>Search Agents</strong>, <strong>Post-training</strong>, and <strong>Multimodal Large Language Models (MLLMs)</strong>.</p>
+    <p>During my undergraduate studies, I participated in research on embodied intelligence technology for humanoid robots, led by Changjiang Scholar Prof. Jiafu Tang, supervised by Prof. Ming Gao.</p>
+
+    <h2>📣 Share Happiness With You</h2>
+    <ul>
+      <li>🎮 Achieved C6 Columbia in Genshin Impact — My second C6 character after Furina.</li>
+      <li>🎮 Reached peak 2000 points and Legendary King tier in Honor of Kings S43.</li>
+      <li>🎉 Our paper <em>DPEPO</em> was accepted to <strong>ACL 2026</strong>!</li>
+      <li>🏆 Achieved SOTA performance across Multimodal DeepResearch benchmarks (BrowseComp-VL, MM-BrowseComp, LiveVQA, MMSearch, and Human's Last Exam).</li>
+      <li>🏆 Achieved 1st place in average score across GUI Grounding benchmarks (ScreenSpot-Pro, ScreenSpot-V2, and MMBench-GUI).</li>
+      <li>🏆 Outperformed existing fine-grained RL methods on Embodied Simulated benchmarks (ALFWorld and ScienceWorld).</li>
+      <li>🏆 Achieved Rank 1 among 7B-scale models on BFCL, and surpassed all open-source and proprietary models on Extended BFCL.</li>
+    </ul>
+
+    <h2>🧑🏻‍💻 Internship Experiences</h2>
+    <ul>
+      <li><strong>Algorithm Intern</strong>, DiDi Map Research (Beijing), 2025.11 – 2026.10</li>
+    </ul>
+
+    <h2>🏆 Honors &amp; Awards</h2>
+    <ul>
+      <li><strong>Academic Scholarship</strong>, 2025</li>
+      <li><strong>Model Student Scholarship</strong>, 2024</li>
+      <li><strong>The First Prize Scholarship</strong>, 2023</li>
+    </ul>
+
+    <h2>📝 Publications</h2>
+  </div>
+
 <div class="pub-category">Agentic Post-Training, Reinforcement Learning</div>
 <ul class="pub-list">
   <li class="pub-item">
@@ -115,7 +186,7 @@ During my undergraduate studies, I participated in research on embodied intellig
     <span class="pub-meta">
       <span class="pub-badge pub-badge-ccf">CCF-A</span>
       <span class="pub-badge pub-badge-venue">ACL 2026</span>
-      <span class="pub-badge pub-badge-role">First Author</span>
+      <span class="pub-badge pub-badge-role"><span data-lang="zh">第一作者</span><span data-lang="en">First Author</span></span>
     </span>
   </li>
   <li class="pub-item">
@@ -125,8 +196,8 @@ During my undergraduate studies, I participated in research on embodied intellig
     <span class="pub-meta">
       <span class="pub-badge pub-badge-ccf">CCF-A</span>
       <span class="pub-badge pub-badge-venue">SIGIR 2027</span>
-      <span class="pub-badge pub-badge-role">First Author</span>
-      <span class="pub-badge pub-badge-status">Under Review</span>
+      <span class="pub-badge pub-badge-role"><span data-lang="zh">第一作者</span><span data-lang="en">First Author</span></span>
+      <span class="pub-badge pub-badge-status"><span data-lang="zh">在投中</span><span data-lang="en">Under Review</span></span>
     </span>
   </li>
   <li class="pub-item">
@@ -136,8 +207,8 @@ During my undergraduate studies, I participated in research on embodied intellig
     <span class="pub-meta">
       <span class="pub-badge pub-badge-ccf">CCF-A</span>
       <span class="pub-badge pub-badge-venue">KDD 2026</span>
-      <span class="pub-badge pub-badge-role">Co-first Author</span>
-      <span class="pub-badge pub-badge-status">Under Review</span>
+      <span class="pub-badge pub-badge-role"><span data-lang="zh">共同一作</span><span data-lang="en">Co-first Author</span></span>
+      <span class="pub-badge pub-badge-status"><span data-lang="zh">在投中</span><span data-lang="en">Under Review</span></span>
     </span>
   </li>
   <li class="pub-item">
@@ -147,8 +218,8 @@ During my undergraduate studies, I participated in research on embodied intellig
     <span class="pub-meta">
       <span class="pub-badge pub-badge-ccf">CCF-B</span>
       <span class="pub-badge pub-badge-venue">GeoInformatica</span>
-      <span class="pub-badge pub-badge-role">First Author</span>
-      <span class="pub-badge pub-badge-status">Under Review</span>
+      <span class="pub-badge pub-badge-role"><span data-lang="zh">第一作者</span><span data-lang="en">First Author</span></span>
+      <span class="pub-badge pub-badge-status"><span data-lang="zh">在投中</span><span data-lang="en">Under Review</span></span>
     </span>
   </li>
   <li class="pub-item">
@@ -158,8 +229,8 @@ During my undergraduate studies, I participated in research on embodied intellig
     <span class="pub-meta">
       <span class="pub-badge pub-badge-ccf">CCF-A</span>
       <span class="pub-badge pub-badge-venue">WWW 2027</span>
-      <span class="pub-badge pub-badge-role">Co-first Author</span>
-      <span class="pub-badge pub-badge-status">Under Review</span>
+      <span class="pub-badge pub-badge-role"><span data-lang="zh">共同一作</span><span data-lang="en">Co-first Author</span></span>
+      <span class="pub-badge pub-badge-status"><span data-lang="zh">在投中</span><span data-lang="en">Under Review</span></span>
     </span>
   </li>
   <li class="pub-item">
@@ -216,3 +287,22 @@ During my undergraduate studies, I participated in research on embodied intellig
     </span>
   </li>
 </ul>
+</div>
+
+<script>
+(function() {
+  var saved = null;
+  try { saved = localStorage.getItem('site_lang'); } catch (e) {}
+  var root = document.getElementById('lang-root');
+  if (root && (saved === 'en' || saved === 'zh')) {
+    root.className = 'lang-' + saved;
+  }
+})();
+function toggleLanguage() {
+  var root = document.getElementById('lang-root');
+  if (!root) return;
+  var next = root.classList.contains('lang-zh') ? 'en' : 'zh';
+  root.className = 'lang-' + next;
+  try { localStorage.setItem('site_lang', next); } catch (e) {}
+}
+</script>
