@@ -125,8 +125,8 @@ redirect_from:
   </div>
 
   <div data-lang="zh">
-    <p>你好！我是<strong>电子科技大学（UESTC）</strong>计算机科学与技术专业硕士研究生，是<strong>时空大数据与智能团队</strong>的成员，导师为 <a href="https://shengaopku.github.io/" target="_blank"><strong>高莘教授</strong></a>。我的研究方向包括 <strong>Search Agents</strong>、<strong>Post-training</strong> 以及 <strong>Multimodal Large Language Models</strong>。</p>
-    <p>本科阶段，我曾参与人形机器人具身智能技术相关研究，由长江学者<strong>唐家福教授</strong>领衔，<strong>高明教授</strong>指导。</p>
+    <p>你好！我是<strong>电子科技大学（UESTC）</strong>计算机科学与技术专业硕士研究生，是<strong>时空大数据与智能团队</strong>的成员，导师为 <a href="https://shengaopku.github.io/" target="_blank"><strong>高莘教授</strong></a>。本科阶段，我曾参与人形机器人具身智能技术相关研究，由长江学者<strong>唐家福教授</strong>领衔，<strong>高明教授</strong>指导。</p>
+    <p>我的研究方向包括 <strong>Agentic Search</strong>、<strong>Post-training</strong> 以及 <strong>Multimodal Large Language Models</strong>。</p>
 
     <h2>📣 分享快乐</h2>
     <ul>
@@ -155,8 +155,8 @@ redirect_from:
   </div>
 
   <div data-lang="en">
-    <p>Hi! I am a Master's student in Computer Science at the University of Electronic Science and Technology of China (UESTC), where I am a member of the Spatiotemporal Big Data and Intelligence Team, supervised by <a href="https://shengaopku.github.io/" target="_blank">Prof. Shen Gao</a>. My research interests include <strong>Search Agents</strong>, <strong>Post-training</strong>, and <strong>Multimodal Large Language Models (MLLMs)</strong>.</p>
-    <p>During my undergraduate studies, I participated in research on embodied intelligence technology for humanoid robots, led by Changjiang Scholar Prof. Jiafu Tang, supervised by Prof. Ming Gao.</p>
+    <p>Hi! I am a Master's student in Computer Science at the University of Electronic Science and Technology of China (UESTC), where I am a member of the Spatiotemporal Big Data and Intelligence Team, supervised by <a href="https://shengaopku.github.io/" target="_blank">Prof. Shen Gao</a>. During my undergraduate studies, I participated in research on embodied intelligence technology for humanoid robots, led by Changjiang Scholar Prof. Jiafu Tang, supervised by Prof. Ming Gao.</p>
+    <p>My research interests include <strong>Agentic Search</strong>, <strong>Post-training</strong>, and <strong>Multimodal Large Language Models</strong>.</p>
 
     <h2>📣 Share Happiness With You</h2>
     <ul>
