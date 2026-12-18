@@ -7,20 +7,20 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I am a Master's student in Computer Science at the University of Electronic Science and Technology of China (UESTC), where I am a member of the Spatiotemporal Big Data and Intelligence Team, supervised by Prof. Shen Gao. My research interests include **LLM-based Agents**, **Reinforcement Learning**, and **Multimodal Large Language Models (MLLMs)**. 
+Hi! I am a Master's student in Computer Science at the University of Electronic Science and Technology of China (UESTC), where I am a member of the Spatiotemporal Big Data and Intelligence Team, supervised by Prof. Shen Gao. My research interests include **Search Agents**, **Post-training**, and **Multimodal Large Language Models (MLLMs)**.
 
 During my undergraduate studies, I participated in research on embodied intelligence technology for humanoid robots, led by Changjiang Scholar Prof. Jiafu Tang, supervised by Prof. Ming Gao.
 
-## 📣 News
+## 📣 Share Happiness With You
 
+- **[2026.02]** 🎮 Achieved C6 Columbia in Genshin Impact — My second C6 character after Furina.
 - **[2026.05]** 🎮 Reached peak 2000 points and Legendary King tier in Honor of Kings S43.
 - **[2026.03]** 🎉 Our paper *DPEPO* was accepted to **ACL 2026**!
-- **[2026.02]** 🎮 Achieved C6 Columbia in Genshin Impact — My second C6 character after Furina.
 - **[2026.01]** 🏆 Achieved Rank 1 on the BFCL benchmark among 7B-scale models.
 
 ## 🧑🏻‍💻 Internship Experiences
 
-- **Algorithm Intern**, DiDi Map Research (Beijing), 2025.12 – 2026.07
+- **Algorithm Intern**, DiDi Map Research (Beijing), 2025.11 – 2026.10
 
 ## 🏆 Honors & Awards
 
